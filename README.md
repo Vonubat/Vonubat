@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=In+handling+resources%2C+strive+to+avoid+disaster+rather%3Bthan+to+attain+an+optimum.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=400&lines=Cool+URIs+don%27t+change.&multiline=true&height=50)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
