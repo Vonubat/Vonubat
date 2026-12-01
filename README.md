@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=400&lines=Cool+URIs+don%27t+change.&multiline=true&height=50)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+fundamental+problem+with+program+maintenance+is%3Bthat+fixing+a+defect+has+a+substantial+%2820-50+percent%29%3Bchance+of+introducing+another.+So+the+whole+process+is%3Btwo+steps+forward+and+one+step+back.&multiline=true&height=140)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
