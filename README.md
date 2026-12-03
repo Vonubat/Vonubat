@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=One+of+the+greatest+joys+in+computer+programming+is%3Bdiscovering+a+new%2C+faster%2C+more+efficient+algorithm+for%3Bdoing+something+%E2%80%94+particularly+if+a+lot+of%3Bwell-respected+people+have+come+up+with+worse%3Bsolutions.&multiline=true&height=170)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=One+accurate+measurement+is+worth+more+than+a+thousand%3Bexpert+opinions.&multiline=true&height=80)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
