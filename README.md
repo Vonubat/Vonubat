@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=One+accurate+measurement+is+worth+more+than+a+thousand%3Bexpert+opinions.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=I%E2%80%99ll+use+dirty+tricks+for+two+reasons.+One+is%2C+if+it%E2%80%99s%3Breally+going+to+give+me+a+performance+improvement.+Or%3Bsometimes+just+for+pure+pleasure.+In+any+case%2C+I%3Bdocument+it%3B+I+don%E2%80%99t+just+put+it+in+there.&multiline=true&height=140)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
