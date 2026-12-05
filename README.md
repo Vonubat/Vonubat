@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=I%E2%80%99ll+use+dirty+tricks+for+two+reasons.+One+is%2C+if+it%E2%80%99s%3Breally+going+to+give+me+a+performance+improvement.+Or%3Bsometimes+just+for+pure+pleasure.+In+any+case%2C+I%3Bdocument+it%3B+I+don%E2%80%99t+just+put+it+in+there.&multiline=true&height=140)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=The+design+of+the+following+treatise+is+to+investigate%3Bthe+fundamental+laws+of+those+operations+of+the+mind+by%3Bwhich+reasoning+is+performed%3B+to+give+expression+to%3Bthem+in+the+symbolical+language+of+a+Calculus%2C+and+upon%3Bthis+foundation+to+establish+the+science+of+Logic+and%3Bconstruct+its+method.&multiline=true&height=200)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
