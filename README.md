@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=The+design+of+the+following+treatise+is+to+investigate%3Bthe+fundamental+laws+of+those+operations+of+the+mind+by%3Bwhich+reasoning+is+performed%3B+to+give+expression+to%3Bthem+in+the+symbolical+language+of+a+Calculus%2C+and+upon%3Bthis+foundation+to+establish+the+science+of+Logic+and%3Bconstruct+its+method.&multiline=true&height=200)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+best+thing+software+can+be+is+easy%2C+but+the+way+to%3Bdo+this+is+to+get+the+defaults+right%2C+not+to+limit%3Busers%27+choices.&multiline=true&height=110)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
