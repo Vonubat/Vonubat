@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=664&lines=Computer+science+education+cannot+make+anybody+an%3Bexpert+programmer+any+more+than+studying+brushes+and%3Bpigment+can+make+somebody+an+expert+painter.&multiline=true&height=110)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+only+difference+between+a+FA+%5Bfinite+automata%5D+and%3Ba+TM+%5BTuring+machine%5D+is+that+the+TM%2C+unlike+the+FA%2C%3Bhas+paper+and+pencil.+Think+about+it.+It+tells+you%3Bsomething+about+the+power+of+writing.&multiline=true&height=140)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
