@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=640&lines=It+is+not+the+task+of+the+University+to+offer+what%3Bsociety+asks+for%2C+but+to+give+what+society+needs.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=664&lines=One+must+assume+that+there+will+be+lots+of+bugs%2C+and%3Bplan+an+orderly+procedure+for+snaking+them+out.&multiline=true&height=80)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
