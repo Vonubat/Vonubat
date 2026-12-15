@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=676&lines=I+don%27t+believe+in+the+sort+of+eureka+moment+idea.+I%3Bthink+it%27s+a+myth.+I%27m+very+suspicious+that+actually%3BArchimedes+had+been+thinking+about+that+problem+for+a%3Blong+time.&multiline=true&height=140)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=The+programs+we+use+to+conjure+processes+are+like+a%3Bsorcerer%27s+spells.+They+are+carefully+composed+from%3Bsymbolic+expressions+in+arcane+and+esoteric+programming%3Blanguages+that+prescribe+the+tasks+we+want+our%3Bprocesses+to+perform.&multiline=true&height=170)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
