@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=The+programs+we+use+to+conjure+processes+are+like+a%3Bsorcerer%27s+spells.+They+are+carefully+composed+from%3Bsymbolic+expressions+in+arcane+and+esoteric+programming%3Blanguages+that+prescribe+the+tasks+we+want+our%3Bprocesses+to+perform.&multiline=true&height=170)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+good+news+about+computers+is+that+they+do+what+you%3Btell+them+to+do.+The+bad+news+is+that+they+do+what+you%3Btell+them+to+do.&multiline=true&height=110)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
