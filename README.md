@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+good+news+about+computers+is+that+they+do+what+you%3Btell+them+to+do.+The+bad+news+is+that+they+do+what+you%3Btell+them+to+do.&multiline=true&height=110)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=676&lines=A+distributed+system+is+one+in+which+the+failure+of+a%3Bcomputer+you+didn%E2%80%99t+even+know+existed+can+render+your%3Bown+computer+unusable.&multiline=true&height=110)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
