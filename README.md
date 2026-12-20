@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=676&lines=With+the+right+programming%2C+a+computer+can+become+a%3Btheater%2C+a+musical+instrument%2C+a+reference+book%2C+a%3Bchess+opponent.+No+other+entity+in+the+world+except+a%3Bhuman+being+has+such+an+adaptable%2C+universal+nature.&multiline=true&height=140)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=If+you+want+to+set+off+and+go+develop+some+grand+new%3Bthing%2C+you+don%27t+need+millions+of+dollars+of%3Bcapitalization.+You+need+enough+pizza+and+Diet+Coke+to%3Bstick+in+your+refrigerator%2C+a+cheap+PC+to+work+on%2C+and%3Bthe+dedication+to+go+through+with+it.&multiline=true&height=170)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
