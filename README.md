@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+cleaner+and+nicer+the+program%2C+the+faster+it%27s%3Bgoing+to+run.+And+if+it+doesn%27t%2C+it%27ll+be+easy+to+make%3Bit+fast.&multiline=true&height=110)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=Chemical+engineers+learned+long+ago+that+a+process+that%3Bworks+in+the+laboratory+cannot+be+implemented+in+a%3Bfactory+in+only+one+step.&multiline=true&height=110)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
