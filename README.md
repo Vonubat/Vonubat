@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=592&lines=All+too+many+of+our+software+systems+are%2C%3Barchitecturally%2C+little+more+than+shantytowns.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=Any+fool+can+write+code+that+a+computer+can+understand.%3BGood+programmers+write+code+that+humans+can+understand.&multiline=true&height=80)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
