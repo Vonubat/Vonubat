@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=676&lines=A+programmer+who+subconsciously+views+himself+as+an%3Bartist+will+enjoy+what+he+does+and+will+do+it+better.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=676&lines=A+few+months+writing+code+can+save+you+a+few+hours+in%3Bdesign.&multiline=true&height=80)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
