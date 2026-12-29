@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=676&lines=Educators%2C+generals%2C+dieticians%2C+psychologists%2C+and%3Bparents+program.+Armies%2C+students%2C+and+some+societies%3Bare+programmed.&multiline=true&height=110)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=640&lines=Computer+programs+are+the+most+complex+things+that%3Bhumans+make.&multiline=true&height=80)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
