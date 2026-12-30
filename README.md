@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=640&lines=Computer+programs+are+the+most+complex+things+that%3Bhumans+make.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=688&lines=The+path+to+the+CEO%27s+office+should+not+be+through+the%3BCFO%27s+office%2C+and+it+should+not+be+through+the%3Bmarketing+department.+It+needs+to+be+through%3Bengineering+and+design.&multiline=true&height=140)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
