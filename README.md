@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=640&lines=Mathematicians+stand+on+each+others%27+shoulders+and%3Bcomputer+scientists+stand+on+each+others%27+toes.&multiline=true&height=80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=6CC644&width=700&lines=There+are+two+ways+of+constructing+a+software+design%3A%3BOne+way+is+to+make+it+so+simple+that+there+are%3Bobviously+no+deficiencies%2C+and+the+other+way+is+to+make%3Bit+so+complicated+that+there+are+no+obvious%3Bdeficiencies.+The+first+method+is+far+more+difficult.&multiline=true&height=170)](https://git.io/typing-svg)
 
 #### 📫 How to reach me:
 
